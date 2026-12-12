@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###",
+  "#C#",
+  "###"
+ ],
+ "key": {
+  "#": "minecraft:deepslate_bricks",
+  "C": "cobaltified:cobalt_ingot"
+ },
+ "result": {
+  "id": "cobaltified:dark_cobalt_bricks",
+  "count": 8
+ }
+}

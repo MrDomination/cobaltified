@@ -1,0 +1,12 @@
+{
+ "type": "cobaltified:cobalt_palace",
+ "biomes": "#cobaltified:has_structure/cobalt_palace",
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {
+  "monster": {
+   "bounding_box": "full",
+   "spawns": []
+  }
+ }
+}

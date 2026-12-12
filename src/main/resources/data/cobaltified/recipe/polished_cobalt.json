@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "##",
+  "##"
+ ],
+ "key": {
+  "#": "cobaltified:cobalt_bricks"
+ },
+ "result": {
+  "id": "cobaltified:polished_cobalt",
+  "count": 4
+ }
+}

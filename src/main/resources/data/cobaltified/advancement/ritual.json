@@ -1,0 +1,28 @@
+{
+ "parent": "cobaltified:root",
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:netherite_block"
+  },
+  "title": {
+   "translate": "advancements.cobaltified.ritual.title"
+  },
+  "description": {
+   "translate": "advancements.cobaltified.ritual.description"
+  },
+  "frame": "goal"
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ],
+ "rewards": {
+  "experience": 50
+ }
+}

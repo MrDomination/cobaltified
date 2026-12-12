@@ -1,0 +1,33 @@
+{
+ "parent": "cobaltified:apple",
+ "criteria": {
+  "ate": {
+   "trigger": "minecraft:consume_item",
+   "conditions": {
+    "item": {
+     "items": "cobaltified:enchanted_cobalt_apple"
+    }
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "cobaltified:enchanted_cobalt_apple"
+  },
+  "title": {
+   "translate": "advancements.cobaltified.enchanted_apple.title"
+  },
+  "description": {
+   "translate": "advancements.cobaltified.enchanted_apple.description"
+  },
+  "frame": "goal"
+ },
+ "requirements": [
+  [
+   "ate"
+  ]
+ ],
+ "rewards": {
+  "experience": 50
+ }
+}

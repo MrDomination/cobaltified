@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": "cobaltified:dark_cobalt_bricks"
+ },
+ "result": {
+  "id": "cobaltified:dark_cobalt_brick_wall",
+  "count": 6
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###",
+  "#C#",
+  "###"
+ ],
+ "key": {
+  "#": "minecraft:stone_bricks",
+  "C": "cobaltified:cobalt_ingot"
+ },
+ "result": {
+  "id": "cobaltified:cobalt_bricks",
+  "count": 8
+ }
+}

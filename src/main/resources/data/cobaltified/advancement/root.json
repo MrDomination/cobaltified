@@ -1,0 +1,70 @@
+{
+ "criteria": {
+  "raw_cobalt": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "cobaltified:raw_cobalt"
+     }
+    ]
+   }
+  },
+  "cobalt_nugget": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "cobaltified:cobalt_nugget"
+     }
+    ]
+   }
+  },
+  "cobalt_ingot": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "cobaltified:cobalt_ingot"
+     }
+    ]
+   }
+  },
+  "palace": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": {
+     "type": "minecraft:entity_properties",
+     "entity": "this",
+     "predicate": {
+      "minecraft:location": {
+       "structures": "cobaltified:cobalt_palace"
+      }
+     }
+    }
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "cobaltified:cobalt_block"
+  },
+  "title": {
+   "translate": "advancements.cobaltified.root.title"
+  },
+  "description": {
+   "translate": "advancements.cobaltified.root.description"
+  },
+  "background": "cobaltified:block/dark_cobalt_bricks",
+  "announce_to_chat": false,
+  "show_toast": false
+ },
+ "requirements": [
+  [
+   "raw_cobalt",
+   "cobalt_nugget",
+   "cobalt_ingot",
+   "palace"
+  ]
+ ]
+}

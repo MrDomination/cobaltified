@@ -1,0 +1,28 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1,
+   "condition": {
+    "type": "minecraft:survives_explosion"
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "cobaltified:cobalt_brick_slab",
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": 2,
+      "condition": {
+       "type": "minecraft:match_block",
+       "blocks": "cobaltified:cobalt_brick_slab",
+       "state": {
+        "type": "double"
+       }
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

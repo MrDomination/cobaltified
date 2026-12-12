@@ -1,0 +1,28 @@
+{
+ "parent": "cobaltified:palace",
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "cobaltified:cobalt_throne"
+  },
+  "title": {
+   "translate": "advancements.cobaltified.throne.title"
+  },
+  "description": {
+   "translate": "advancements.cobaltified.throne.description"
+  },
+  "frame": "goal"
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ],
+ "rewards": {
+  "experience": 50
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "cobaltified:block/cobalt_brick_slab"
+    },
+    "type=double": {
+      "model": "cobaltified:block/cobalt_bricks"
+    },
+    "type=top": {
+      "model": "cobaltified:block/cobalt_brick_slab_top"
+    }
+  }
+}

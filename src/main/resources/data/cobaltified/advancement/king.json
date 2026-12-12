@@ -1,0 +1,37 @@
+{
+ "parent": "cobaltified:palace",
+ "criteria": {
+  "killed": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "minecraft:entity_properties",
+     "entity": "this",
+     "predicate": {
+      "minecraft:entity_type": "cobaltified:cobalt_king"
+     }
+    }
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "cobaltified:cobalt_king_spawn_egg"
+  },
+  "title": {
+   "translate": "advancements.cobaltified.king.title"
+  },
+  "description": {
+   "translate": "advancements.cobaltified.king.description"
+  },
+  "frame": "challenge"
+ },
+ "requirements": [
+  [
+   "killed"
+  ]
+ ],
+ "rewards": {
+  "experience": 100
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "structures": [
+  {
+   "structure": "cobaltified:cobalt_palace",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "salt": 270927279,
+  "separation": 20,
+  "spacing": 80,
+  "spread_type": "triangular"
+ }
+}

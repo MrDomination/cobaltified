@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "CCC",
+  "CAC",
+  "CCC"
+ ],
+ "key": {
+  "C": "cobaltified:cobalt_nugget",
+  "A": "minecraft:apple"
+ },
+ "result": {
+  "id": "cobaltified:cobalt_apple",
+  "count": 1
+ }
+}

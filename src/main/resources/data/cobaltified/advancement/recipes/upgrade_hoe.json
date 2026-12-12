@@ -1,0 +1,32 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_item": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "cobaltified:cobalt_ingot"
+     }
+    ]
+   }
+  },
+  "has_the_recipe": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipes": "cobaltified:upgrade_hoe"
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_item"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "cobaltified:upgrade_hoe"
+  ]
+ }
+}

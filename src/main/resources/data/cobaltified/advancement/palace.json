@@ -1,0 +1,35 @@
+{
+ "parent": "cobaltified:root",
+ "criteria": {
+  "palace": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": {
+     "type": "minecraft:entity_properties",
+     "entity": "this",
+     "predicate": {
+      "minecraft:location": {
+       "structures": "cobaltified:cobalt_palace"
+      }
+     }
+    }
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "cobaltified:chiseled_cobalt"
+  },
+  "title": {
+   "translate": "advancements.cobaltified.palace.title"
+  },
+  "description": {
+   "translate": "advancements.cobaltified.palace.description"
+  }
+ },
+ "requirements": [
+  [
+   "palace"
+  ]
+ ]
+}

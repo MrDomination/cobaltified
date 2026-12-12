@@ -1,0 +1,1 @@
+{"required":true,"minVersion":"0.8","package":"com.mrdomination80.cobaltified.mixin","compatibilityLevel":"JAVA_21","mixins":["LivingEntityMixin","AnvilMenuMixin","BlockMixin","DisplayAccessor","BlockDisplayAccessor"],"injectors":{"defaultRequire":1}}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "cobaltified:block/cobalt_bricks",
+    "side": "cobaltified:block/cobalt_bricks",
+    "top": "cobaltified:block/cobalt_bricks"
+  }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  " N ",
+  "NGN",
+  " N "
+ ],
+ "key": {
+  "N": "cobaltified:cobalt_nugget",
+  "G": "minecraft:glowstone"
+ },
+ "result": {
+  "id": "cobaltified:cobalt_lamp",
+  "count": 1
+ }
+}

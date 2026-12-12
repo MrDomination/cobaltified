@@ -1,0 +1,28 @@
+{
+ "parent": "cobaltified:full_set",
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "cobaltified:cobalt_helmet"
+  },
+  "title": {
+   "translate": "advancements.cobaltified.transform.title"
+  },
+  "description": {
+   "translate": "advancements.cobaltified.transform.description"
+  },
+  "frame": "goal"
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ],
+ "rewards": {
+  "experience": 50
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "cobaltified:block/dark_cobalt_bricks"
+  }
+}

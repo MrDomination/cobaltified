@@ -1,0 +1,32 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_item": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "cobaltified:raw_cobalt_block"
+     }
+    ]
+   }
+  },
+  "has_the_recipe": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipes": "cobaltified:raw_cobalt_from_block"
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_item"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "cobaltified:raw_cobalt_from_block"
+  ]
+ }
+}

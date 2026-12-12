@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_wall_side",
+  "textures": {
+    "wall": "cobaltified:block/dark_cobalt_bricks"
+  }
+}

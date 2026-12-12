@@ -1,0 +1,71 @@
+{
+ "parent": "cobaltified:ingot",
+ "criteria": {
+  "cobalt_helmet": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "cobaltified:cobalt_helmet"
+     }
+    ]
+   }
+  },
+  "cobalt_chestplate": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "cobaltified:cobalt_chestplate"
+     }
+    ]
+   }
+  },
+  "cobalt_leggings": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "cobaltified:cobalt_leggings"
+     }
+    ]
+   }
+  },
+  "cobalt_boots": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "cobaltified:cobalt_boots"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "cobaltified:cobalt_chestplate"
+  },
+  "title": {
+   "translate": "advancements.cobaltified.full_set.title"
+  },
+  "description": {
+   "translate": "advancements.cobaltified.full_set.description"
+  },
+  "frame": "goal"
+ },
+ "requirements": [
+  [
+   "cobalt_helmet"
+  ],
+  [
+   "cobalt_chestplate"
+  ],
+  [
+   "cobalt_leggings"
+  ],
+  [
+   "cobalt_boots"
+  ]
+ ]
+}

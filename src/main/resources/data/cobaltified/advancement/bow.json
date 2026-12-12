@@ -1,0 +1,31 @@
+{
+ "parent": "cobaltified:tool",
+ "criteria": {
+  "cobalt_bow": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "cobaltified:cobalt_bow"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "cobaltified:cobalt_bow"
+  },
+  "title": {
+   "translate": "advancements.cobaltified.bow.title"
+  },
+  "description": {
+   "translate": "advancements.cobaltified.bow.description"
+  }
+ },
+ "requirements": [
+  [
+   "cobalt_bow"
+  ]
+ ]
+}

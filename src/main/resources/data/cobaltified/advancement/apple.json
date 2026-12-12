@@ -1,0 +1,29 @@
+{
+ "parent": "cobaltified:ingot",
+ "criteria": {
+  "ate": {
+   "trigger": "minecraft:consume_item",
+   "conditions": {
+    "item": {
+     "items": "cobaltified:cobalt_apple"
+    }
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "cobaltified:cobalt_apple"
+  },
+  "title": {
+   "translate": "advancements.cobaltified.apple.title"
+  },
+  "description": {
+   "translate": "advancements.cobaltified.apple.description"
+  }
+ },
+ "requirements": [
+  [
+   "ate"
+  ]
+ ]
+}

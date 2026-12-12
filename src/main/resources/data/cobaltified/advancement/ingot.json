@@ -1,0 +1,31 @@
+{
+ "parent": "cobaltified:root",
+ "criteria": {
+  "cobalt_ingot": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "cobaltified:cobalt_ingot"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "cobaltified:cobalt_ingot"
+  },
+  "title": {
+   "translate": "advancements.cobaltified.ingot.title"
+  },
+  "description": {
+   "translate": "advancements.cobaltified.ingot.description"
+  }
+ },
+ "requirements": [
+  [
+   "cobalt_ingot"
+  ]
+ ]
+}

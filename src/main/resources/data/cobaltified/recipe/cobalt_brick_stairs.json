@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "#  ",
+  "## ",
+  "###"
+ ],
+ "key": {
+  "#": "cobaltified:cobalt_bricks"
+ },
+ "result": {
+  "id": "cobaltified:cobalt_brick_stairs",
+  "count": 4
+ }
+}

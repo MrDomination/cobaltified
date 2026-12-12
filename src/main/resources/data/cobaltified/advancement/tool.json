@@ -1,0 +1,86 @@
+{
+ "parent": "cobaltified:ingot",
+ "criteria": {
+  "cobalt_sword": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "cobaltified:cobalt_sword"
+     }
+    ]
+   }
+  },
+  "cobalt_spear": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "cobaltified:cobalt_spear"
+     }
+    ]
+   }
+  },
+  "cobalt_pickaxe": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "cobaltified:cobalt_pickaxe"
+     }
+    ]
+   }
+  },
+  "cobalt_axe": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "cobaltified:cobalt_axe"
+     }
+    ]
+   }
+  },
+  "cobalt_shovel": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "cobaltified:cobalt_shovel"
+     }
+    ]
+   }
+  },
+  "cobalt_hoe": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "cobaltified:cobalt_hoe"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "cobaltified:cobalt_pickaxe"
+  },
+  "title": {
+   "translate": "advancements.cobaltified.tool.title"
+  },
+  "description": {
+   "translate": "advancements.cobaltified.tool.description"
+  }
+ },
+ "requirements": [
+  [
+   "cobalt_sword",
+   "cobalt_spear",
+   "cobalt_pickaxe",
+   "cobalt_axe",
+   "cobalt_shovel",
+   "cobalt_hoe"
+  ]
+ ]
+}

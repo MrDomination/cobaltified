@@ -1,0 +1,33 @@
+{
+ "parent": "cobaltified:palace",
+ "criteria": {
+  "killed": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "minecraft:entity_properties",
+     "entity": "this",
+     "predicate": {
+      "minecraft:entity_type": "cobaltified:cobalt_guard"
+     }
+    }
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "cobaltified:cobalt_sword"
+  },
+  "title": {
+   "translate": "advancements.cobaltified.guard.title"
+  },
+  "description": {
+   "translate": "advancements.cobaltified.guard.description"
+  }
+ },
+ "requirements": [
+  [
+   "killed"
+  ]
+ ]
+}

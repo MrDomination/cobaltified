@@ -1,0 +1,580 @@
+{
+ "size": [
+  128,
+  64
+ ],
+ "pivots": {
+  "head": [
+   0,
+   24,
+   0
+  ],
+  "body": [
+   0,
+   24,
+   0
+  ],
+  "right_arm": [
+   -5,
+   22,
+   0
+  ],
+  "left_arm": [
+   5,
+   22,
+   0
+  ],
+  "right_leg": [
+   -2,
+   12,
+   0
+  ],
+  "left_leg": [
+   2,
+   12,
+   0
+  ]
+ },
+ "cubes": [
+  {
+   "bone": "head",
+   "name": "helm",
+   "frm": [
+    -4,
+    24,
+    -4
+   ],
+   "to": [
+    4,
+    32,
+    4
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0,
+   "mirror": false
+  },
+  {
+   "bone": "head",
+   "name": "brow",
+   "frm": [
+    -4,
+    29,
+    -5
+   ],
+   "to": [
+    4,
+    30,
+    -4
+   ],
+   "uv": [
+    76,
+    27
+   ],
+   "inflate": 0.1,
+   "mirror": false
+  },
+  {
+   "bone": "head",
+   "name": "chin",
+   "frm": [
+    -2,
+    24,
+    -5
+   ],
+   "to": [
+    2,
+    27,
+    -4
+   ],
+   "uv": [
+    56,
+    27
+   ],
+   "inflate": 0,
+   "mirror": false
+  },
+  {
+   "bone": "head",
+   "name": "ridge",
+   "frm": [
+    -1,
+    31,
+    -5
+   ],
+   "to": [
+    1,
+    33,
+    4
+   ],
+   "uv": [
+    0,
+    16
+   ],
+   "inflate": 0,
+   "mirror": false
+  },
+  {
+   "bone": "head",
+   "name": "ridge_back",
+   "frm": [
+    -1,
+    26,
+    4
+   ],
+   "to": [
+    1,
+    33,
+    5
+   ],
+   "uv": [
+    100,
+    16
+   ],
+   "inflate": 0,
+   "mirror": false
+  },
+  {
+   "bone": "head",
+   "name": "right_ear_plate",
+   "frm": [
+    -5,
+    27,
+    -1
+   ],
+   "to": [
+    -4,
+    31,
+    3
+   ],
+   "uv": [
+    106,
+    16
+   ],
+   "inflate": 0,
+   "mirror": false
+  },
+  {
+   "bone": "head",
+   "name": "left_ear_plate",
+   "frm": [
+    4,
+    27,
+    -1
+   ],
+   "to": [
+    5,
+    31,
+    3
+   ],
+   "uv": [
+    106,
+    16
+   ],
+   "inflate": 0,
+   "mirror": true
+  },
+  {
+   "bone": "body",
+   "name": "torso",
+   "frm": [
+    -4,
+    12,
+    -2
+   ],
+   "to": [
+    4,
+    24,
+    2
+   ],
+   "uv": [
+    64,
+    0
+   ],
+   "inflate": 0,
+   "mirror": false
+  },
+  {
+   "bone": "body",
+   "name": "breastplate",
+   "frm": [
+    -4,
+    17,
+    -2
+   ],
+   "to": [
+    4,
+    24,
+    2
+   ],
+   "uv": [
+    88,
+    0
+   ],
+   "inflate": 0.55,
+   "mirror": false
+  },
+  {
+   "bone": "body",
+   "name": "gorget",
+   "frm": [
+    -3,
+    23,
+    -3
+   ],
+   "to": [
+    3,
+    25,
+    3
+   ],
+   "uv": [
+    76,
+    16
+   ],
+   "inflate": 0.1,
+   "mirror": false
+  },
+  {
+   "bone": "body",
+   "name": "belt",
+   "frm": [
+    -4,
+    12,
+    -2
+   ],
+   "to": [
+    4,
+    14,
+    2
+   ],
+   "uv": [
+    16,
+    27
+   ],
+   "inflate": 0.4,
+   "mirror": false
+  },
+  {
+   "bone": "right_arm",
+   "name": "right_arm",
+   "frm": [
+    -8,
+    12,
+    -2
+   ],
+   "to": [
+    -4,
+    24,
+    2
+   ],
+   "uv": [
+    32,
+    0
+   ],
+   "inflate": 0,
+   "mirror": false
+  },
+  {
+   "bone": "right_arm",
+   "name": "right_shoulder",
+   "frm": [
+    -9,
+    21,
+    -3
+   ],
+   "to": [
+    -4,
+    25,
+    3
+   ],
+   "uv": [
+    54,
+    16
+   ],
+   "inflate": 0.15,
+   "mirror": false
+  },
+  {
+   "bone": "right_arm",
+   "name": "right_shoulder_low",
+   "frm": [
+    -9,
+    19,
+    -2
+   ],
+   "to": [
+    -5,
+    21,
+    2
+   ],
+   "uv": [
+    40,
+    27
+   ],
+   "inflate": 0.25,
+   "mirror": false
+  },
+  {
+   "bone": "right_arm",
+   "name": "right_gauntlet",
+   "frm": [
+    -8,
+    12,
+    -2
+   ],
+   "to": [
+    -4,
+    18,
+    2
+   ],
+   "uv": [
+    22,
+    16
+   ],
+   "inflate": 0.35,
+   "mirror": false
+  },
+  {
+   "bone": "left_arm",
+   "name": "left_arm",
+   "frm": [
+    4,
+    12,
+    -2
+   ],
+   "to": [
+    8,
+    24,
+    2
+   ],
+   "uv": [
+    32,
+    0
+   ],
+   "inflate": 0,
+   "mirror": true
+  },
+  {
+   "bone": "left_arm",
+   "name": "left_shoulder",
+   "frm": [
+    4,
+    21,
+    -3
+   ],
+   "to": [
+    9,
+    25,
+    3
+   ],
+   "uv": [
+    54,
+    16
+   ],
+   "inflate": 0.15,
+   "mirror": true
+  },
+  {
+   "bone": "left_arm",
+   "name": "left_shoulder_low",
+   "frm": [
+    5,
+    19,
+    -2
+   ],
+   "to": [
+    9,
+    21,
+    2
+   ],
+   "uv": [
+    40,
+    27
+   ],
+   "inflate": 0.25,
+   "mirror": true
+  },
+  {
+   "bone": "left_arm",
+   "name": "left_gauntlet",
+   "frm": [
+    4,
+    12,
+    -2
+   ],
+   "to": [
+    8,
+    18,
+    2
+   ],
+   "uv": [
+    22,
+    16
+   ],
+   "inflate": 0.35,
+   "mirror": true
+  },
+  {
+   "bone": "right_leg",
+   "name": "right_leg",
+   "frm": [
+    -4,
+    0,
+    -2
+   ],
+   "to": [
+    0,
+    12,
+    2
+   ],
+   "uv": [
+    48,
+    0
+   ],
+   "inflate": 0,
+   "mirror": false
+  },
+  {
+   "bone": "right_leg",
+   "name": "right_tasset",
+   "frm": [
+    -4,
+    8,
+    -2
+   ],
+   "to": [
+    0,
+    12,
+    2
+   ],
+   "uv": [
+    0,
+    27
+   ],
+   "inflate": 0.45,
+   "mirror": false
+  },
+  {
+   "bone": "right_leg",
+   "name": "right_greave",
+   "frm": [
+    -4,
+    0,
+    -2
+   ],
+   "to": [
+    0,
+    6,
+    2
+   ],
+   "uv": [
+    38,
+    16
+   ],
+   "inflate": 0.3,
+   "mirror": false
+  },
+  {
+   "bone": "right_leg",
+   "name": "right_knee",
+   "frm": [
+    -4,
+    5,
+    -3
+   ],
+   "to": [
+    0,
+    7,
+    -2
+   ],
+   "uv": [
+    66,
+    27
+   ],
+   "inflate": -0.15,
+   "mirror": false
+  },
+  {
+   "bone": "left_leg",
+   "name": "left_leg",
+   "frm": [
+    0,
+    0,
+    -2
+   ],
+   "to": [
+    4,
+    12,
+    2
+   ],
+   "uv": [
+    48,
+    0
+   ],
+   "inflate": 0,
+   "mirror": true
+  },
+  {
+   "bone": "left_leg",
+   "name": "left_tasset",
+   "frm": [
+    0,
+    8,
+    -2
+   ],
+   "to": [
+    4,
+    12,
+    2
+   ],
+   "uv": [
+    0,
+    27
+   ],
+   "inflate": 0.42000000000000004,
+   "mirror": true
+  },
+  {
+   "bone": "left_leg",
+   "name": "left_greave",
+   "frm": [
+    0,
+    0,
+    -2
+   ],
+   "to": [
+    4,
+    6,
+    2
+   ],
+   "uv": [
+    38,
+    16
+   ],
+   "inflate": 0.27,
+   "mirror": true
+  },
+  {
+   "bone": "left_leg",
+   "name": "left_knee",
+   "frm": [
+    0,
+    5,
+    -3
+   ],
+   "to": [
+    4,
+    7,
+    -2
+   ],
+   "uv": [
+    66,
+    27
+   ],
+   "inflate": -0.18,
+   "mirror": true
+  }
+ ]
+}
