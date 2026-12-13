@@ -1,4 +1,4 @@
-# Cobaltified
+<p align="center"><img src="images/title.png" alt="Cobaltified by MrDomination80" width="800"></p>
 
 Fight the Cobalt King, storm his palace, and take his power for yourself.
 

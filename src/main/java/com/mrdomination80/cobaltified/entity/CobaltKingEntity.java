@@ -256,6 +256,7 @@ public class CobaltKingEntity extends Monster {
         this.bossBar.setProgress(this.getHealth() / this.getMaxHealth());
         if (palace != null && this.tickCount % 5 == 0) updateBossBar(sl);
         if (this.isDeadOrDying()) { endSweep(); if (flight != Flight.NONE) setFlight(Flight.NONE); return; }
+        if (this.isNoAi()) return; // a statue for builders and screenshots
         if (this.isNapping()) { tickNap(sl); return; }
         if (flight == Flight.NONE && this.isNoGravity()) this.setNoGravity(false); // never stuck floating after a reload
         sl.sendParticles(ParticleTypes.SOUL_FIRE_FLAME, this.getX(), this.getY() + 1.2, this.getZ(), 3, 0.4, 0.7, 0.4, 0.02);
