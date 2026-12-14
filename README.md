@@ -1,5 +1,7 @@
 <p align="center"><img src="images/title.png" alt="Cobaltified by MrDomination80" width="800"></p>
 
+**Download:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobaltified) | [GitHub releases](https://github.com/MrDomination/cobaltified/releases)
+
 Fight the Cobalt King, storm his palace, and take his power for yourself.
 
 Cobaltified is a Fabric mod for Minecraft 26.3. It adds a new metal that beats netherite, a flying boss who hunts everything in sight, and a rare palace where he sleeps on his throne.
