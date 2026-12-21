@@ -6,7 +6,7 @@ import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
-import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
+import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElement;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.VanillaHudElements;
 import net.fabricmc.fabric.api.event.player.UseBlockCallback;
@@ -62,11 +62,11 @@ public class CobaltifiedClient implements ClientModInitializer {
     public void onInitializeClient() {
         net.fabricmc.fabric.api.client.rendering.v1.ModelLayerRegistry.registerModelLayer(
             com.mrdomination80.cobaltified.client.model.CobaltKingModel.LAYER, com.mrdomination80.cobaltified.client.model.CobaltKingModel::createBodyLayer);
-        EntityRendererRegistry.register(CobaltKingEntity.TYPE, com.mrdomination80.cobaltified.client.render.CobaltKingRenderer::new);
+        registerRenderer(CobaltKingEntity.TYPE, com.mrdomination80.cobaltified.client.render.CobaltKingRenderer::new);
         net.fabricmc.fabric.api.client.rendering.v1.ModelLayerRegistry.registerModelLayer(
             com.mrdomination80.cobaltified.client.model.CobaltGuardModel.LAYER, com.mrdomination80.cobaltified.client.model.CobaltGuardModel::createBodyLayer);
-        EntityRendererRegistry.register(com.mrdomination80.cobaltified.entity.CobaltGuardEntity.TYPE, com.mrdomination80.cobaltified.client.render.CobaltGuardRenderer::new);
-        EntityRendererRegistry.register(com.mrdomination80.cobaltified.entity.SeatEntity.TYPE, net.minecraft.client.renderer.entity.NoopRenderer::new);
+        registerRenderer(com.mrdomination80.cobaltified.entity.CobaltGuardEntity.TYPE, com.mrdomination80.cobaltified.client.render.CobaltGuardRenderer::new);
+        registerRenderer(com.mrdomination80.cobaltified.entity.SeatEntity.TYPE, net.minecraft.client.renderer.entity.NoopRenderer::new);
         KEY_TRANSFORM = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.cobaltified.transform", InputConstants.getKey("key.keyboard.r").getValue(), CAT));
 
         // ---- packets from the server ----
@@ -173,20 +173,32 @@ public class CobaltifiedClient implements ClientModInitializer {
         });
 
         // ---- ability hotbar replaces the normal hotbar while transformed ----
-        HudElementRegistry.replaceElement(VanillaHudElements.HOTBAR, original -> (g, delta) -> {
+        HudElementRegistry.replaceElement(VanillaHudElements.HOTBAR, original -> replacing(original, g -> {
             Minecraft mc = Minecraft.getInstance();
             if (isTransformed(mc)) drawAbilityBar(g, mc);
-            else original.extractRenderState(g, delta);
-        });
+            else original.extractRenderState(g);
+        }));
         // ...and the item-name popup shows the ability name instead of the held item's name
-        HudElementRegistry.replaceElement(VanillaHudElements.HELD_ITEM_TOOLTIP, original -> (g, delta) -> {
+        HudElementRegistry.replaceElement(VanillaHudElements.HELD_ITEM_TOOLTIP, original -> replacing(original, g -> {
             Minecraft mc = Minecraft.getInstance();
-            if (!isTransformed(mc)) { original.extractRenderState(g, delta); return; }
+            if (!isTransformed(mc)) { original.extractRenderState(g); return; }
             if (nameTimer <= 0) return;
             int sel = Math.min(mc.player.getInventory().getSelectedSlot(), N - 1);
             int alpha = Math.min(255, nameTimer * 256 / 10);
             if (alpha > 8) g.centeredText(mc.font, CobaltKingPower.ABILITY_NAMES[sel], g.guiWidth() / 2, g.guiHeight() - 59, (alpha << 24) | 0x6FE4FF);
-        });
+        }));
+    }
+
+    /** Draws our version of a HUD element, while the original keeps ticking its own animations. */
+    private static HudElement replacing(HudElement original, java.util.function.Consumer<GuiGraphicsExtractor> draw) {
+        return new HudElement() {
+            @Override public void update(net.minecraft.client.DeltaTracker delta) { original.update(delta); }
+            @Override public void extractRenderState(GuiGraphicsExtractor g) { draw.accept(g); }
+        };
+    }
+
+    private static <T extends net.minecraft.world.entity.Entity> void registerRenderer(net.minecraft.world.entity.EntityType<? extends T> type, net.minecraft.client.renderer.entity.EntityRendererProvider<T> provider) {
+        net.minecraft.client.renderer.entity.EntityRenderers.register(net.minecraft.client.core.registries.BuiltInClientRegistries.ENTITY_RENDERER, type, provider);
     }
 
     private static void drawAbilityBar(GuiGraphicsExtractor g, Minecraft mc) {

@@ -36,11 +36,11 @@ public final class KingFlight {
             float yaw = e.getYRot() * Mth.DEG_TO_RAD;
             double fwd = -dx * Mth.sin(yaw) + dz * Mth.cos(yaw), side = dx * Mth.cos(yaw) + dz * Mth.sin(yaw);
             a.fly += ((flying ? 1 : 0) - a.fly) * 0.18f;
-            float g = flying ? Mth.clamp((float) (fwd - 0.06) / 0.45f, 0, 1) : 0;
+            float g = flying ? Math.clamp((float) (fwd - 0.06) / 0.45f, 0f, 1f) : 0;
             a.glide += (g - a.glide) * 0.2f;
             float d = flying && dy < -0.28 ? 1 : 0;
             a.dive += (d - a.dive) * 0.3f;
-            float sd = flying ? Mth.clamp((float) side / 0.4f, -1, 1) : 0;
+            float sd = flying ? Math.clamp((float) side / 0.4f, -1f, 1f) : 0;
             a.side += (sd - a.side) * 0.15f;
         }
         ANIMS.keySet().retainAll(seen);

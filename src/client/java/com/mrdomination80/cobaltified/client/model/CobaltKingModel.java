@@ -179,7 +179,7 @@ public class CobaltKingModel extends EntityModel<CobaltKingRenderState> implemen
         capeTop.xRot = Math.max(capeTop.xRot, 0.04f);
         capeMid.xRot = Math.max(capeMid.xRot, -capeTop.xRot + 0.02f);
         capeLow.xRot = Math.max(capeLow.xRot, -(capeTop.xRot + capeMid.xRot) + 0.02f);
-        capeTop.zRot = Mth.clamp(capeTop.zRot, -0.15f, 0.15f);
+        capeTop.zRot = Math.clamp(capeTop.zRot, -0.15f, 0.15f);
     }
 
     /** How much an attack animation is currently overriding his arms (the battle stance steps aside). */
@@ -419,7 +419,7 @@ public class CobaltKingModel extends EntityModel<CobaltKingRenderState> implemen
         return v[v.length - 1];
     }
 
-    private static float ease(float x) { x = Mth.clamp(x, 0, 1); return x * x * (3 - 2 * x); }
+    private static float ease(float x) { x = Math.clamp(x, 0f, 1f); return x * x * (3 - 2 * x); }
     private static float sq(float x) { return x * x; }
 
     /** 0 outside [0,len], ramps up over `in` ticks and down over the last `out` ticks. */

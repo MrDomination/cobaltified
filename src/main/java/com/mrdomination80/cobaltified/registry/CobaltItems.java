@@ -69,8 +69,8 @@ public class CobaltItems {
     public static final Item COBALT_CHESTPLATE = reg("cobalt_chestplate", Item::new, new Item.Properties().humanoidArmor(COBALT_ARMOR, ArmorType.CHESTPLATE).fireResistant());
     public static final Item COBALT_LEGGINGS = reg("cobalt_leggings", Item::new, new Item.Properties().humanoidArmor(COBALT_ARMOR, ArmorType.LEGGINGS).fireResistant());
     public static final Item COBALT_BOOTS = reg("cobalt_boots", Item::new, new Item.Properties().humanoidArmor(COBALT_ARMOR, ArmorType.BOOTS).fireResistant());
-    public static final Item COBALT_KING_SPAWN_EGG = reg("cobalt_king_spawn_egg", SpawnEggItem::new, new Item.Properties().spawnEgg(com.mrdomination80.cobaltified.entity.CobaltKingEntity.TYPE));
-    public static final Item COBALT_GUARD_SPAWN_EGG = reg("cobalt_guard_spawn_egg", SpawnEggItem::new, new Item.Properties().spawnEgg(com.mrdomination80.cobaltified.entity.CobaltGuardEntity.TYPE));
+    public static final Item COBALT_KING_SPAWN_EGG = reg("cobalt_king_spawn_egg", SpawnEggItem::new, new Item.Properties().spawns(com.mrdomination80.cobaltified.entity.CobaltKingEntity.TYPE));
+    public static final Item COBALT_GUARD_SPAWN_EGG = reg("cobalt_guard_spawn_egg", SpawnEggItem::new, new Item.Properties().spawns(com.mrdomination80.cobaltified.entity.CobaltGuardEntity.TYPE));
     public static final Item COBALT_HORSE_ARMOR = reg("cobalt_horse_armor", Item::new, new Item.Properties().horseArmor(COBALT_ARMOR).fireResistant());
     public static final Item COBALT_NAUTILUS_ARMOR = reg("cobalt_nautilus_armor", Item::new, new Item.Properties().nautilusArmor(COBALT_ARMOR).fireResistant());
 

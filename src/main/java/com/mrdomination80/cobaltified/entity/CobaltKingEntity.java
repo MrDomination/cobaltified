@@ -741,8 +741,8 @@ public class CobaltKingEntity extends Monster {
         double gx = target.getX() + Math.cos(orbit) * 7, gz = target.getZ() + Math.sin(orbit) * 7;
         double y = Math.max(target.getY() + 6, groundY(sl, gx, gz) + 3);
         if (hall != null && hall.contains(this.position()) && hall.contains(target.position())) { // stay off the walls and the ceiling
-            gx = net.minecraft.util.Mth.clamp(gx, hall.minX + 2.5, hall.maxX - 2.5);
-            gz = net.minecraft.util.Mth.clamp(gz, hall.minZ + 2.5, hall.maxZ - 2.5);
+            gx = Math.clamp(gx, hall.minX + 2.5, hall.maxX - 2.5);
+            gz = Math.clamp(gz, hall.minZ + 2.5, hall.maxZ - 2.5);
             y = Math.min(y, hall.maxY - 4);
         }
         roamVel = steer(new Vec3(gx, y + Math.sin(flightTicks * 0.08) * 0.6, gz)).multiply(1, 0, 1);
@@ -763,7 +763,7 @@ public class CobaltKingEntity extends Monster {
         Vec3 ahead = this.position().add(dir.scale(10));
         // 12 blocks over the highest ground here or just ahead, so hills are climbed before he reaches them
         double floor = Math.max(groundY(sl, this.getX(), this.getZ()), groundY(sl, ahead.x, ahead.z));
-        double vy = net.minecraft.util.Mth.clamp((floor + 12 + Math.sin(flightTicks * 0.05) - this.getY()) * 0.08, -0.3, 0.4);
+        double vy = Math.clamp((floor + 12 + Math.sin(flightTicks * 0.05) - this.getY()) * 0.08, -0.3, 0.4);
         if (this.horizontalCollision) vy = 0.4;
         roamVel = roamVel.add(dir.scale(0.5).subtract(roamVel).scale(0.08)); // wide, smooth turns
         this.setDeltaMovement(roamVel.x, vy, roamVel.z);

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.0+26.4
+
+The same mod as 1.0.0, now for Minecraft 26.4 and 26.4.1 (Fabric).
+
+- Updated for Minecraft 26.4 and 26.4.1
+- No gameplay changes
+- Still on 26.3? Keep using 1.0.0
+
 ## 1.0.0
 
 First release, for Minecraft 26.3 (Fabric).

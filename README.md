@@ -4,7 +4,7 @@
 
 Fight the Cobalt King, storm his palace, and take his power for yourself.
 
-Cobaltified is a Fabric mod for Minecraft 26.3. It adds a new metal that beats netherite, a flying boss who hunts everything in sight, and a rare palace where he sleeps on his throne.
+Cobaltified is a Fabric mod for Minecraft 26.4 and 26.4.1. For 26.3, use version 1.0.0. It adds a new metal that beats netherite, a flying boss who hunts everything in sight, and a rare palace where he sleeps on his throne.
 
 ## What it adds
 
@@ -37,7 +37,7 @@ Sitting on a Cobalt Throne also transforms you, with no armor needed, but the th
 There are also cobalt building blocks and 13 advancements.
 
 ## Installing
-1. Install [Fabric Loader](https://fabricmc.net/use/) for Minecraft 26.3.
+1. Install [Fabric Loader](https://fabricmc.net/use/) for Minecraft 26.4 or 26.4.1.
 2. Put [Fabric API](https://github.com/FabricMC/fabric/releases) and the Cobaltified jar in your `mods` folder.
 
 In multiplayer, the server and every player need the mod.
